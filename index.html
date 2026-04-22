@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belle Plaine Veterinary Concierge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">🐾</div>
+          <div>
+            <p class="brand-title">Belle Plaine Vet</p>
+            <p class="brand-subtitle">Concierge Care</p>
+          </div>
+        </div>
+
+        <nav>
+          <a href="#/home" data-route="/home">Practice & Services</a>
+          <a href="#/scheduling" data-route="/scheduling">Scheduling</a>
+          <a href="#/medications" data-route="/medications">Medications</a>
+          <a href="#/login" data-route="/login">Login</a>
+          <a href="#/dashboard-owner" data-route="/dashboard-owner">Owner Dashboard</a>
+          <a href="#/dashboard-admin" data-route="/dashboard-admin">Admin Dashboard</a>
+          <a href="#/dashboard-reception" data-route="/dashboard-reception">Receptionist Dashboard</a>
+          <a href="#/portal" data-route="/portal">Member & Pet Portal</a>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <section class="page" data-page="/home">
+          <header class="hero">
+            <div>
+              <p class="eyebrow">Premium Veterinary Experience</p>
+              <h1>Compassionate, modern care for every stage of your pet's life.</h1>
+              <p>
+                Welcome to Belle Plaine Veterinary Concierge — where advanced medicine,
+                thoughtful hospitality, and a calm environment come together.
+              </p>
+            </div>
+            <div class="hero-card">
+              <h3>Today's Snapshot</h3>
+              <ul>
+                <li>Open Hours: 7:30 AM – 7:00 PM</li>
+                <li>Doctors On-site: 4</li>
+                <li>Average Wait Time: 11 min</li>
+                <li>Emergency Slots Available: 2</li>
+              </ul>
+            </div>
+          </header>
+
+          <section class="panel">
+            <h2>Services</h2>
+            <div class="service-grid">
+              <article>
+                <h3>Preventive Wellness</h3>
+                <p>Head-to-tail exams, vaccination plans, nutrition coaching, and annual diagnostics.</p>
+              </article>
+              <article>
+                <h3>Diagnostics</h3>
+                <p>Digital radiology, ultrasound, in-house lab analysis, and specialist referrals.</p>
+              </article>
+              <article>
+                <h3>Surgery & Dentistry</h3>
+                <p>Soft tissue surgery, advanced dental cleaning/extractions, and pain management.</p>
+              </article>
+              <article>
+                <h3>Senior & Chronic Care</h3>
+                <p>Personalized plans for arthritis, endocrine disorders, and age-related conditions.</p>
+              </article>
+            </div>
+          </section>
+        </section>
+
+        <section class="page" data-page="/scheduling">
+          <div class="panel">
+            <h2>Scheduling</h2>
+            <p class="muted">Calendar module reserved. This page currently loads an intentionally blank calendar shell.</p>
+            <div class="blank-calendar">
+              <div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div>
+              <div class="empty-slot" colspan="7"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" data-page="/medications">
+          <div class="panel">
+            <h2>Medications</h2>
+            <p class="muted">Medication inventory and refill workflows can be connected here. Placeholder shown below.</p>
+            <img src="assets/medications-placeholder.svg" alt="Medication placeholder" class="placeholder-image" />
+          </div>
+        </section>
+
+        <section class="page" data-page="/login">
+          <div class="panel login-panel">
+            <h2>Secure Team Login</h2>
+            <p class="muted">Demo mode: click-through authentication enabled.</p>
+            <form id="login-form">
+              <label>
+                Email
+                <input type="email" value="team@belleplainevet.com" required />
+              </label>
+              <label>
+                Password
+                <input type="password" value="password" required />
+              </label>
+              <label>
+                Role
+                <select id="role-select">
+                  <option value="owner">Owner</option>
+                  <option value="admin">Admin</option>
+                  <option value="reception">Receptionist</option>
+                </select>
+              </label>
+              <button type="submit">Continue</button>
+            </form>
+          </div>
+        </section>
+
+        <section class="page" data-page="/dashboard-owner">
+          <div class="panel">
+            <h2>Owner Dashboard</h2>
+            <div class="stats-row">
+              <article><p>Monthly Revenue</p><h3>$148,220</h3></article>
+              <article><p>Client Satisfaction</p><h3>98.4%</h3></article>
+              <article><p>Appointments Today</p><h3>43</h3></article>
+            </div>
+            <table>
+              <thead><tr><th>Clinic KPI</th><th>Current</th><th>Target</th></tr></thead>
+              <tbody>
+                <tr><td>Wellness Plan Enrollment</td><td>332</td><td>350</td></tr>
+                <tr><td>Dental Conversion Rate</td><td>41%</td><td>45%</td></tr>
+                <tr><td>Repeat Client Rate</td><td>87%</td><td>90%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="page" data-page="/dashboard-admin">
+          <div class="panel">
+            <h2>Admin Dashboard</h2>
+            <div class="stats-row">
+              <article><p>Staff On Shift</p><h3>19</h3></article>
+              <article><p>Open Tickets</p><h3>6</h3></article>
+              <article><p>Inventory Alerts</p><h3>3</h3></article>
+            </div>
+            <table>
+              <thead><tr><th>Task</th><th>Owner</th><th>Status</th><th>Due</th></tr></thead>
+              <tbody>
+                <tr><td>Q2 Controlled Substance Audit</td><td>Dr. Lang</td><td>In Progress</td><td>Apr 28</td></tr>
+                <tr><td>New Client Welcome Kit Refresh</td><td>Marin</td><td>Ready</td><td>Apr 25</td></tr>
+                <tr><td>Exam Room 3 Equipment Check</td><td>T. Jones</td><td>Scheduled</td><td>Apr 24</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="page" data-page="/dashboard-reception">
+          <div class="panel">
+            <h2>Receptionist Dashboard</h2>
+            <div class="stats-row">
+              <article><p>Check-ins Pending</p><h3>5</h3></article>
+              <article><p>Calls Waiting</p><h3>2</h3></article>
+              <article><p>Refill Requests</p><h3>7</h3></article>
+            </div>
+            <table>
+              <thead><tr><th>Time</th><th>Pet</th><th>Client</th><th>Visit Type</th></tr></thead>
+              <tbody>
+                <tr><td>9:00 AM</td><td>Milo</td><td>Jordan West</td><td>Wellness Exam</td></tr>
+                <tr><td>9:30 AM</td><td>Luna</td><td>K. Freeman</td><td>Dermatology Recheck</td></tr>
+                <tr><td>10:15 AM</td><td>Scout</td><td>L. Patel</td><td>Vaccine Booster</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="page" data-page="/portal">
+          <div class="panel">
+            <h2>Member & Pet Portal</h2>
+            <div class="pet-grid">
+              <article>
+                <h3>Charlie • Golden Retriever</h3>
+                <p>Age: 6 years</p>
+                <p>Next Visit: May 12, 2026</p>
+                <p>Current Plan: Wellness Plus</p>
+              </article>
+              <article>
+                <h3>Nori • Domestic Shorthair</h3>
+                <p>Age: 3 years</p>
+                <p>Next Visit: June 03, 2026</p>
+                <p>Current Plan: Indoor Annual</p>
+              </article>
+            </div>
+            <h3 class="subheading">Recent Updates</h3>
+            <ul class="updates">
+              <li>Lab results posted for Charlie (Apr 20, 2026)</li>
+              <li>Nori refill request approved (Apr 19, 2026)</li>
+              <li>Invoice #10424 paid (Apr 18, 2026)</li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
